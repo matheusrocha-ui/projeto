@@ -1,0 +1,19 @@
+{
+  "name": "mvc-produto-exemplo",
+  "version": "1.0.0",
+  "description": "Exemplo simples de padrão MVC em TypeScript (feito por aluno iniciante).",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.3"
+  }
+}
